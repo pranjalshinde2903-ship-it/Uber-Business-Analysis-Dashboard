@@ -29,4 +29,5 @@ Revenue Segmentation – by customer, vehicle type, and payment method
 Rider Behavior Analysis – payment trends, rider categories (first, return, regular)
 
 7. Screenshot :
-   https://github.com/pranjalshinde2903-ship-it/Uber-Business-Analysis-Dashboard/blob/main/Dashbaord.png
+   [Dashbaord Preview}.(https://github.com/pranjalshinde2903-ship-it/Uber-Business-Analysis-Dashboard/blob/main/Dashbaord.png)
+   
